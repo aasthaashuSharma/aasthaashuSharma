@@ -6,6 +6,15 @@ Hi, I’m Aastha 👋
 
 I’m a passionate developer with strong interest in full-stack development, OCR-based automation, and real-time web applications. I enjoy solving problems, writing clean code, and continuously learning new technologies.
 
+### 🧩 My Tech Tools
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+
+
+
 🛠 Tech Stack
 
 Languages: C++, Java, JavaScript, SQL
